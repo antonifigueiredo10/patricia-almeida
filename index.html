@@ -186,10 +186,13 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .emp-2 li svg{color:#f07a28}
 .emp-2 .btn{background:#f07a28;color:#fff;box-shadow:0 12px 28px -10px rgba(240,122,40,.7)}
 .emp-2 .emp-logo{display:flex;align-items:center;gap:12px;margin-bottom:14px}
-.emp-3{background:#fff;border:1.5px dashed #d7c7ad;color:var(--mut)}
-.emp-3 .emp-tag{background:var(--ouro-cl);color:#94713c}
-.emp-3 li svg{color:var(--ouro)}
-.emp-3 .btn{border-color:var(--lin)}
+.emp-3{background:#fff;border:1px solid var(--lin);color:var(--mut)}
+.emp-3 h3{color:#0f2a44;font-family:var(--sans);font-weight:800;letter-spacing:-.03em;font-size:32px;margin:0}
+.emp-3 h3 span{color:#e0661a}
+.emp-3 .emp-logo{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.emp-3 .emp-tag{background:#fdeee2;color:#a8430a}
+.emp-3 li svg{color:#e0661a}
+.emp-3 .btn{background:#0f2a44;color:#fff;box-shadow:0 12px 28px -10px rgba(15,42,68,.55)}
 .emp-bg{position:absolute;right:-30px;bottom:-30px;width:200px;height:200px;opacity:.07;color:currentColor}
 .emp-1 .emp-bg,.emp-2 .emp-bg{color:#fff}
 
@@ -324,8 +327,11 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 [data-tema=escuro] .sec-ink{border-top:1px solid #1b1d22;border-bottom:1px solid #1b1d22}
 [data-tema=escuro] .sobre-cartao,[data-tema=escuro] .emp-1,[data-tema=escuro] .contato,[data-tema=escuro] .sim-res{border:1px solid #23252b}
 [data-tema=escuro] .sobre-cartao blockquote,[data-tema=escuro] .sobre-cartao cite b,[data-tema=escuro] .passo h4,[data-tema=escuro] .sec-ink .cab h2,[data-tema=escuro] .contato h2,[data-tema=escuro] .sim-parcela,[data-tema=escuro] .sim-linhas b,[data-tema=escuro] .emp-1 h3,[data-tema=escuro] .canal{color:#fff}
-[data-tema=escuro] .emp-3{background:var(--cartao);border-color:#4a3f2e}
-[data-tema=escuro] .emp-3 .emp-tag{color:var(--ouro2)}
+[data-tema=escuro] .emp-3{background:var(--cartao);border-color:#2f3540}
+[data-tema=escuro] .emp-3 h3{color:#fff}
+[data-tema=escuro] .emp-3 h3 span,[data-tema=escuro] .emp-3 li svg{color:#f07a28}
+[data-tema=escuro] .emp-3 .btn{background:#f07a28;color:#fff}
+[data-tema=escuro] .emp-3 .emp-tag{background:rgba(240,122,40,.16);color:#f6a066}
 [data-tema=escuro] .campo input[type=number]{background:#0f1013;color:var(--ink)}
 [data-tema=escuro] .faq details[open] summary i{background:var(--ouro);border-color:var(--ouro);color:#0d0e11}
 [data-tema=escuro] .menu .btn.btn-ink{color:#0d0e11}
@@ -516,11 +522,11 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stro
       <svg class="emp-bg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M3 12l9-8 9 8M6 10v10h12V10"/></svg>
     </article>
     <article class="emp emp-3 rev d2">
-      <span class="emp-tag">Em breve</span>
-      <h3>Construção civil</h3>
-      <p>Projetos de construção civil com o mesmo cuidado do crédito: do terreno à obra entregue. Os detalhes deste projeto chegam em breve.</p>
-      <ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Obras residenciais e comerciais</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Crédito para construção</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Acompanhamento da obra</li></ul>
-      <a class="btn btn-linha" href="https://wa.me/556796181614?text=Ol%C3%A1%2C%20Patricia!%20Quero%20saber%20sobre%20o%20projeto%20de%20constru%C3%A7%C3%A3o%20civil." target="_blank" rel="noopener">Quero saber primeiro</a>
+      <span class="emp-tag">Construção civil</span>
+      <div class="emp-logo"><svg width="44" height="44" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#0f2a44"/><path d="M8.5 25V15L17 8l8.5 7v10z" fill="none" stroke="#fff" stroke-width="2.3" stroke-linejoin="round"/><path d="M14.2 25v-6h5.6v6z" fill="#f07a28"/></svg><h3>Casa<span>365</span></h3></div>
+      <p>O aplicativo para quem vai construir: calcula a lista de materiais pela planta ou pelas medidas da casa e mostra em qual loja cada item sai mais barato.</p>
+      <ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Lista de materiais pela planta</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Preço de cada item, loja por loja</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Compras e gastos por etapa da obra</li></ul>
+      <a class="btn" href="https://casa365.com.br/" target="_blank" rel="noopener">Conhecer o Casa365</a>
       <svg class="emp-bg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M2 20h20M4 20V9l6-4v15M10 20V5l10 5v10M14 12h2M14 16h2"/></svg>
     </article>
   </div>
